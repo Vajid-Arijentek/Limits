@@ -151,6 +151,20 @@ the Gemini → Hermes linking) you want both installed and used.
 
 ---
 
+## One-Click Setup & Run
+
+Prefer to skip the manual steps above? Two options:
+
+- **macOS Finder** — double-click `Start LIMIts.command`. It installs
+  dependencies if they're missing, sets up the global `hermes-orchestrator`
+  plugin (see section 5) if it doesn't exist yet, starts the dashboard on
+  http://localhost:3001, and opens your browser.
+- **Terminal** — run `./setup.sh` from the project root. On macOS, use
+  `./setup.sh --service` to additionally install the always-on LaunchAgent
+  (see section 6) so the dashboard keeps running after login or reboot.
+
+---
+
 ## 4. Quick Start
 
 ```bash
